@@ -2,6 +2,20 @@
 
 ## Branch Strategy
 
+This project uses three types of branches:
+
+| Branch Name   | Scope                   | Must be Functional |
+|:--------------|:------------------------|:------------------:|
+| main          | Latest Release          |        Yes         |
+| develop       | Release Ready Features  |        Yes         |
+| feature/...   | Features in development |         No         |
+
+``feature/..``-branches must only be merged into develop after they have been thoroughly tested and approved for merging.
+
+``develop`` must be functional at all times and can contain features that have not yet been released.
+
+``main`` contains the code of the latest release
+
 ## Commit Strategy
 
 Each commit must follow this structure: `MM-<STORY_KEY> [<TYPE>]: <MESSAGE>`
